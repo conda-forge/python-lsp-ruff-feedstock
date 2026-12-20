@@ -1,5 +1,5 @@
 bot:
-  inspection: hint-all
+  inspection: hint
 conda_build:
   error_overlinking: true
 conda_build_tool: rattler-build
