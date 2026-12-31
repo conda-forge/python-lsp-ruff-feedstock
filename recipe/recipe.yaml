@@ -42,7 +42,6 @@ requirements:
     - python >=${{ python_min }}
     - python-lsp-server-base
     - ruff >=${{ ruff_min }}
-    - tomli >=1.1.0
 
 tests:
   - package_contents:
